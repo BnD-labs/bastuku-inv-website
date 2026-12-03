@@ -18,6 +18,15 @@ test("the business schema carries the street address", async ({ page }) => {
 	expect(business.address.streetAddress).toContain(SITE.building);
 	expect(business.address.streetAddress).toContain(SITE.unit);
 	expect(business.telephone).toEqual([SITE.phoneE164, SITE.phone2E164]);
+	expect(business.sameAs).toEqual([SITE.facebook]);
+});
+
+test("the footer links the Facebook page in a new tab", async ({ page }) => {
+	await page.goto("/");
+	const fb = page.locator("footer").getByRole("link", { name: "Facebook" });
+	await expect(fb).toHaveAttribute("href", SITE.facebook);
+	await expect(fb).toHaveAttribute("target", "_blank");
+	await expect(fb).toHaveAttribute("rel", /noopener/);
 });
 
 test("the footer and contact page show the office address", async ({ page }) => {

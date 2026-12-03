@@ -21,6 +21,10 @@ export const SITE = {
 	city: "Lusaka",
 	country: "Zambia",
 	url: "https://bastuku-inv.com",
+	// The only social profile so far, supplied by BASTUKU on 2026-12-03. Add a
+	// network here only once a real profile exists; dead links read as
+	// abandoned.
+	facebook: "https://www.facebook.com/profile.php?id=61593802280751",
 } as const;
 
 export const CONTACT_EMAIL = SITE.email;

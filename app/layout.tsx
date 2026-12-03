@@ -39,6 +39,8 @@ const localBusiness = {
 		addressCountry: "ZM",
 	},
 	foundingDate: String(SITE.foundedYear),
+	// Ties the Facebook page to this business in search results.
+	sameAs: [SITE.facebook],
 	areaServed: COVERAGE_TIERS.flatMap((t) => t.areas),
 };
 

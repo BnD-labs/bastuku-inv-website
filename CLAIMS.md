@@ -47,6 +47,6 @@ in this file ships to production until the **Status** column reads
 - [ ] Client logos — naming clients is approved (claim #22); logos would need the files and each client's say-so
 - [x] Physical address for the business schema — added from the company profile (claim #25)
 - [x] Business registration number — the PACRA company number is on `/for-business` (claim #21); the footer stays short
-- [ ] Social media profile URLs — the rebuilt site shows no social links at all, so nothing is dead. Add them to the footer when real profiles exist
+- [x] Social media profile URLs — Facebook supplied 2026-12-03 (`SITE.facebook`; footer and JSON-LD `sameAs`). No other network has a profile yet, so none is linked
 - [ ] Resend domain verification for `bastuku-inv.com` — lead emails send from
       `noreply@bastuku-inv.com` and will not deliver until the domain is verified
